@@ -1,0 +1,21 @@
+# Exclude large original video files (keep proxies only)
+Episodes/**/*.mp4
+Episodes/**/*.mov
+!Episodes/**/*_proxy.mp4
+
+Characters/**/*.mp4
+Characters/**/*.mov
+!Characters/**/*_proxy.mp4
+
+Production/**/*.mp4
+Production/**/*.mov
+!Production/**/*_proxy.mp4
+
+Assets/Video/**/*.mp4
+Assets/Video/**/*.mov
+
+# Exclude compressed files in original directories
+**/*_compressed.mp4
+
+# Keep Proxies folder
+!Proxies/**/*
